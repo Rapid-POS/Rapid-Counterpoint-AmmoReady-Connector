@@ -78,6 +78,11 @@ Note: Orders cancelled after the sync has run must be cancelled/refunded in both
 ---
  
 ## Bug Fixes  
+
+### Order Download Fix for Field Length Limits  
+Fixed an issue where some AmmoReady orders did not download into Counterpoint.  
+- Previously, if the AmmoReady data for the Name, Phone 1, Email, Address 1, Address 2, or Zip Code fields exceeded the Counterpoint field length, the order did not download into Counterpoint.  
+- These fields are now truncated to the Counterpoint field length so the order downloads, consistent with the existing behavior for other fields.
  
 ### Charge Sales Tax Sync Fix  
 Fixed an issue where the Charge Sales Tax setting for items in Counterpoint was not updating in AmmoReady.  
